@@ -1,0 +1,18 @@
+# Programación Tradicional vs Orientada a Objetos
+
+*Nombre:* Tatiana Jacqueline Moreira Zambrano
+
+## 📝 Diferencias entre ambos enfoques
+
+### Programación Tradicional
+- Se organiza con funciones y procedimientos
+- Los datos y las instrucciones están por separado
+- Es más directa y lineal
+
+### Programación Orientada a Objetos
+- Se organiza con clases y objetos
+- Los datos y las acciones están juntos en cada objeto
+- Es más fácil de reutilizar y organizar
+
+## 💡 Conclusión
+Cada enfoque tiene sus ventajas. La programación orientada a objetos nos ayuda a representar mejor cosas de la vida real, como nuestras mascotas.
